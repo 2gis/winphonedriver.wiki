@@ -1,3 +1,4 @@
+# Command-Line Options
 Following command-line options are supported (none of them is required).
 ***
 
