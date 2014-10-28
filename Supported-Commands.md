@@ -17,7 +17,7 @@ POST	/session/:sessionId/back	Navigate backwards in the browser history, if poss
 
 ***
 #### ExecuteScript
-For details see [[Command-Execute-Script]]
+For details see [[Command Execute Script]]
 
 POST	/session/:sessionId/execute	Inject a snippet of JavaScript into the page for execution in the context of the currently selected frame.
 
@@ -46,10 +46,12 @@ POST	/session/:sessionId/element	Search for an element on the page, starting fro
 #### FindElements
 POST	/session/:sessionId/elements	Search for multiple elements on the page, starting from the document root.
 
+See [[Finding Elements]] for supported strategies.
 ***
 #### FindChildElement
 POST	/session/:sessionId/element/:id/element	Search for an element on the page, starting from the identified element.
 
+See [[Finding Elements]] for supported strategies.
 ***
 #### FindChildElements
 POST	/session/:sessionId/element/:id/elements	Search for multiple elements on the page, starting from the identified element.
