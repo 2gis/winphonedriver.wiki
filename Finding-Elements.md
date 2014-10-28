@@ -14,7 +14,7 @@ Use this when you know AutomationProperties.Name attribute of an element.
 ```python
 driver.find_element_by_name('AddressLabel')
 ```
-> Before 0.1.5414.25590 `name` strategy used `Name` property, not `AutomationProperties.Name`
+> <sub>Before 0.1.5414.25590 *name* strategy used `Name` property, not `AutomationProperties.Name`</sub>
 
 ***
 
@@ -28,7 +28,7 @@ driver.find_element_by_tag_name('System.Windows.Controls.TextBlock')
 ***
 
 #### xname
-Transitional. To be depricated. Use this when you want to locate an element by its Name property (NOT AutomationProperties.Name). Not recomended. Add `AutomationProperties.Name` to the element you are planning to use in test and use `name` strategy instead.
+Transitional. To be depricated. Use this when you want to locate an element by its Name property (NOT AutomationProperties.Name). Not recomended. Add `AutomationProperties.Name` to the element you are planning to use in test and use *name* strategy instead.
 ```python
 from selenium.webdriver.common.by import By
 
