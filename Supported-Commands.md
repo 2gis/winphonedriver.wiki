@@ -67,6 +67,12 @@ GET	/session/:sessionId/element/:id/text	Returns the visible text for the elemen
 POST	/session/:sessionId/element/:id/value	Send a sequence of key strokes to an element.
 
 ***
+#### GetElementAttribute
+GET	/session/:sessionId/element/:id/attribute/:name	Get the value of an element's attribute.
+
+> Added in v 0.1.5414.18473
+
+***
 #### IsElementDisplayed
 GET	/session/:sessionId/element/:id/displayed	Determine if an element is currently displayed.
 
